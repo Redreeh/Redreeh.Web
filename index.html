@@ -3,14 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Connect to style sheet -->
-    <link rel="stylesheet" href="styles.css">
     
     <!-- Custom font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+
+    <!-- Connect to style sheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Website tab icon -->
+    <link rel="icon" href="Assets/Icons/Favicon_White.png" type="png">
 
     <!-- Browser tab text -->
     <title>Redreeh's Web</title>
@@ -121,11 +124,28 @@
         <div class="middle-section">
             <!-- Add a profile picture in middle left -->
             <div class="profile">
-                <img src="Assets/ProfilePictures/Asura.jpg">
+                <div class="profile-title">
+                    <h3>Profile</h3>
+                </div>
 
-                <!-- Status -->
+                <div class="profile-content-wrapper">
+                    <img src="Assets/ProfilePictures/Asura.jpg"> 
 
-                <!-- Add a looping song that can be paused and muted -->
+                    <!-- Info -->
+                    <div class="profile-info">
+                        <ul>
+                            <li>
+                                <p>Name: Redreeh</p>
+                            </li>
+                            <li>
+                                <p>Age: 23</p>
+                            </li>
+                            <li>
+                                <p>Location: The Netherlands</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </div>
 
             <!-- Add a currently doing section somewhere -->
@@ -166,7 +186,50 @@
         </div>
 
         <aside class="sidebar-right">
-            idk yet
+            <!-- Add a looping song that can be paused and muted -->
+            <div class="music-player">
+
+                <!-- Top row: Album artwork and song information -->
+                <div class="music-top-row">
+                    <div class="music-icon">
+                        <img id="album-art" src="Assets/Icons/RedIpod.gif" alt="Album artwork">
+                    </div>
+
+                    <div class="music-info">
+                        <span class="song-title" id="song-title">Loading...</span>
+                        <span class="song-artist" id="song-artist">Loading...</span>
+                    </div>
+                </div>
+
+                <!-- Bottom row: Playback and volume controls -->
+                <div class="music-bottom-row">
+                    <div class="music-controls">
+                        <button id="music-previous-button" aria-label="Previous song">⏮</button>
+                        <button id="music-play-button" aria-label="Play or pause">▶︎</button>
+                        <button id="music-next-button" aria-label="Next song">⏭</button>
+                    </div>
+
+                     <div class="volume-control">
+                        <span class="volume-icon">၊၊||၊</span>
+                        <input type="range"
+                            id="volume-slider"
+                            min="0"
+                            max="100"
+                            value="50"
+                            aria-label="Volume">
+                    </div>
+                </div>
+
+                <audio id="profile-music" autoplay loop>
+                    <source src="Assets/Audio/REDRED.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+
+            <!-- Load jsmediatags library for reading audio metadata -->
+            <script src="https://cdn.jsdelivr.net/npm/jsmediatags@3.9.7/dist/jsmediatags.min.js"></script>
+            <!-- Connect to javascript file -->
+            <script src="script.js"></script>
         </aside>
     </main>
 
