@@ -138,3 +138,22 @@ volumeSlider.addEventListener("input", () => {
 
 // Start with the first song
 loadSong(0, false);
+
+
+
+// Status
+async function loadStatus() {
+    const response = await fetch("Data/status.json");
+    const data = await response.json();
+
+    document.getElementById("statusText").textContent =
+        data.status;
+
+    document.getElementById("statusEmoji").textContent =
+        data.emoji;
+
+    document.getElementById("statusLastUpdated").textContent =
+        "Last updated: " + data.lastUpdated;
+}
+
+loadStatus();

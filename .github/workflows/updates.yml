@@ -1,0 +1,32 @@
+name: Generate changelog
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Generate changelog
+        run: python3 generate_updates.py
+
+      - name: Commit changelog
+        run: |
+          if ! git diff --quiet -- Data/updates.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add Data/updates.json
+            git commit -m "chore: update changelog [skip ci]"
+            git push
+          fi

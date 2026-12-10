@@ -1,43 +1,77 @@
 body{
-    background-image: url(Assets/Background/SpaceBackground.jpg);
-    color: red;
+    background-image: url('Assets/Background/RedCyber.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
 
-    font-family: "Michroma", sans-serif;
-    font-weight: 400;
+    /* Text */
+    color: #f3d7d7;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 500;
     font-style: normal;
     font-size: small;
 }
 
 /* FONTS */
-.michroma-regular {
-    font-family: "Michroma", sans-serif;
-    font-weight: 400;
-    font-style: normal;
+.jetBrains-mono {
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 }
 
-header {
+header, footer {
     width: 80%;
-    margin: 15px auto;
+    margin: 10px auto;
     padding: 15px;
     box-sizing: border-box;
-    background-color: black;
+    background-color: #0c0000;
     text-align: center;
+    border-radius: 6px;
+    border: 1px solid #8f0808;
+}
+
+hr {
+    margin: 0;
 }
 
 .main-container {
     width: 80%;
     display: flex;
-    gap: 15px;
+    gap: 10px;
     margin: 0 auto;
 }
 
 /* NAV */
 .sidebar-left {
-    background-color: black;
     flex-shrink: 0;
     position: sticky;
-    padding: 15px;
     width: 20%;
+}
+
+.navigation-side {
+    height: 100%;
+    background-color: #0c0000;
+    border-radius: 6px;
+    border: 1px solid #8f0808;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5vh;
+    gap: 10px;
+}
+
+.row-container-wrapper {
+    display:  flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.row-container {
+    display: flex;
+    width: 50%;
+    height: 100%
 }
 
 .sidebar-left ul {
@@ -59,33 +93,50 @@ header {
 }
 
 .middle-section {
-    background-color: black;
-    flex: 1;
-    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 60%;
+}
+
+.container-wrapper {
+    display: flex;
+    flex-direction: column;
+    background-color: #0c0000;
+    border-radius: 6px;
+    border: 1px solid #8f0808;
+    flex-grow: 1;
 }
 
 .profile {
     display: flex;
-    flex-direction: column;
-    padding: 5%;
-    gap: 10px;
 }
 
-.profile-title {
-    background-color: #5E0909;
-    color: black;
-}
-
-.profile-title h3 {
-    margin: 8px;
-}
-
-.profile-content-wrapper {
-    display: flex;
+.section-title h3 {
+    margin: 0;
 }
 
 .profile img {
     width: 30%;
+}
+
+.verticle-text {
+    width: 70%;
+    padding-left: 5%;
+    font-size: 16px;
+}
+
+.status {
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    gap: 8px;
+}
+
+.status small {
+    font-size: 10px;
+    font-style: italic;
 }
 
 .profile-info {
@@ -94,28 +145,36 @@ header {
     width: 70%;
 }
 
+.profile-info ul {
+    padding: 0;
+    margin: 0;
+}
+
 .profile-info li {
     list-style-type: none;
     line-height: 1.5;
 }
 
-.currently {
-    padding: 5%;
-    text-align: center;
-    width: 60%;
-    margin: 20px auto;
-}
-
 .currently ul {
     list-style-type: none;
     text-align: left;
-    line-height: 1.8;
+    line-height: 1.5;
+}
+
+.currently li {
+    display: flex;
+    flex-direction: row;
+}
+
+.updates-section {
+    height: 100%;
 }
 
 .sidebar-right {
-    background-color: black;
     width: 20%;
-    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 /* MUSIC PLAYER */
@@ -123,13 +182,8 @@ header {
     display: flex;
     flex-direction: column;
     gap: 12px;
-
     width: 95%;
-    box-sizing: border-box;
-    padding: 12px;
-
-    background: #101010;
-    border: 1px solid #5E0909;
+    margin: 0 auto;
 }
 
 .music-top-row {
@@ -145,7 +199,6 @@ header {
     width: 64px;
     min-width: 64px;
     align-self: stretch;
-
     overflow: hidden;
     border-radius: 6px;
 }
@@ -179,12 +232,10 @@ header {
 .song-title {
     font-weight: bold;
     font-size: 13px;
-    color: #dee4e6;
 }
 
 .song-artist {
     font-size: 11px;
-    color: #dee4e6;
 }
 
 .music-bottom-row {
@@ -216,7 +267,7 @@ header {
     border-radius: 50%;
 
     background: #5E0909;
-    color: #dee4e6;
+    color: #f3d7d7;
 
     cursor: pointer;
     font-size: 11px;
@@ -237,7 +288,6 @@ header {
 
 .volume-icon {
     font-size: 14px;
-    color: #dee4e6;
 }
 
 #volume-slider {
@@ -250,6 +300,12 @@ header {
     accent-color: #5E0909;
 }
 /* END MUSIC PLAYER */
+
+.code ul {
+    list-style-image: url("Assets/Icons/HelloKittyNod.gif");
+    list-style-type: disc;
+    line-height: 2.5;
+}
 
 .blinkies {
   text-align: center;
@@ -266,15 +322,6 @@ header {
 }
 
 /* FOOTER */
-footer{
-    width: 80%;
-    margin: 15px auto;
-    text-align: center;
-    padding: 15px;
-    background-color: black;
-    box-sizing: border-box;
-}
-
 .socials ul {
     text-decoration: none;
     list-style-type: none;
