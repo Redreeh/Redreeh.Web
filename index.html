@@ -35,93 +35,34 @@
                 <hr width="100%" color="#8f0808" size="1"/>
 
                 <div class="container">
-                    <h3>
-                        Me
-                    </h3>
                     <ul>
                         <li>
                             <a class="personal" href="index.html">
-                                <span class="icon-default">
-                                    <!-- <img class="icon-static" src="assets/Icons/Web_Bullet.png">
-                                    <img class="icon-hover" src="assets//Icons/Web_Effect.png"> -->
-                                </span>
                                 Home
                             </a>
                         </li>
                         <li>
-                            <a class="personal" href="Pages/Me/about.html">
-                                <span class="icon-default">
-                                    <!-- <img class="icon-static" src="assets/Icons/Web_Bullet.png">
-                                    <img class="icon-hover" src="assets//Icons/Web_Effect.png"> -->
-                                </span>
-                                About Me
-                            </a>
-                        </li>
-                        <li>
                             <a class="personal" href="Pages/Me/blog.html">
-                                <span class="icon-default">
-                                    <!-- <img class="icon-static" src="assets/Icons/Web_Bullet.png">
-                                    <img class="icon-hover" src="assets//Icons/Web_Effect.png"> -->
-                                </span>
                                 Blog
                             </a>
                         </li>
                         <li>
                             <a class="personal" href="Pages/Me/animemanga.html">
-                                <span class="icon-default">
-                                    <!-- <img class="icon-static" src="assets/Icons/Web_Bullet.png">
-                                    <img class="icon-hover" src="assets//Icons/Web_Effect.png"> -->
-                                </span>
                                 Anime & Manga
                             </a>
                         </li>
                         <li>
-                            <a class="personal" href="Pages/Me/music.html">
-                                <span class="icon-default">
-                                    <!-- <img class="icon-static" src="assets/Icons/Web_Bullet.png">
-                                    <img class="icon-hover" src="assets//Icons/Web_Effect.png"> -->
-                                </span>
-                                Music
-                            </a>
-                        </li>
-                    </ul>
-                    <br>
-
-                    <h3>
-                        Projects
-                    </h3>
-                    <ul>
-                        <li>
                             <a class="creative" href="Pages/MyWork/gamedev.html">
-                                <span class="icon-default">
-                                    <!-- <img class="icon-static" src="assets/Icons/Web_Bullet.png">
-                                    <img class="icon-hover" src="assets//Icons/Web_Effect.png"> -->
-                                </span>
-                                Games
+                                Projects
                             </a>
                         </li>
                         <li>
                             <a class="creative" href="Pages/MyWork/art.html">
-                                <span class="icon-default">
-                                    <!-- <img class="icon-static" src="assets/Icons/Web_Bullet.png">
-                                    <img class="icon-hover" src="assets//Icons/Web_Effect.png"> -->
-                                </span>
                                 Art
                             </a>   
                         </li>
-                    </ul>
-                    <br>
-
-                    <h3>
-                        Misc
-                    </h3>
-                    <ul>
                         <li>
                             <a class="misc" href="Pages/ForYou/resources.html">
-                                <span class="icon-default">
-                                    <!-- <img class="icon-static" src="assets/Icons/Web_Bullet.png">
-                                    <img class="icon-hover" src="assets//Icons/Web_Effect.png"> -->
-                                </span>
                                 Resources
                             </a>
                         </li>
@@ -307,11 +248,6 @@
                         </div>
                     </div>
                 </div>
-
-                <!-- Load jsmediatags library for reading audio metadata -->
-                <script src="https://cdn.jsdelivr.net/npm/jsmediatags@3.9.7/dist/jsmediatags.min.js"></script>
-                <!-- Connect to javascript file -->
-                <script src="script.js"></script>
             </div>
 
             <div class="container-wrapper">
@@ -338,6 +274,9 @@
                             <li>
                                 Aseprite
                             </li>
+                            <li>
+                                Nobara Linux
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -354,7 +293,9 @@
                 <hr width="100%" color="#8f0808" size="1"/>
 
                 <div class="container">
-                    <button type="button">Click Me!</button>
+                    <label id="countLabel">0</label>
+
+                    <button id="countButton">Click Here!</button>
                 </div>
             </div>
         </aside>
@@ -379,5 +320,10 @@
             </ul>
         </div>
     </footer>
+
+    <!-- Load jsmediatags library for reading audio metadata -->
+    <script src="https://cdn.jsdelivr.net/npm/jsmediatags@3.9.7/dist/jsmediatags.min.js"></script>
+    <!-- Connect to javascript file -->
+    <script src="script.js"></script>
 </body>
 </html>

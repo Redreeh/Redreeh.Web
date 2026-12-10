@@ -140,8 +140,7 @@ volumeSlider.addEventListener("input", () => {
 loadSong(0, false);
 
 
-
-// Status
+// STATUS
 async function loadStatus() {
     const response = await fetch("Data/status.json");
     const data = await response.json();
@@ -157,3 +156,13 @@ async function loadStatus() {
 }
 
 loadStatus();
+
+let countLabel = document.getElementById("countLabel");
+let countButton = document.getElementById("countButton");
+
+let count = 0;
+// COUNTING
+countButton.onclick = function(){
+    count++;
+    countLabel.textContent = count;
+}

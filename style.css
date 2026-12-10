@@ -44,7 +44,6 @@ hr {
 /* NAV */
 .sidebar-left {
     flex-shrink: 0;
-    position: sticky;
     width: 20%;
 }
 
@@ -76,7 +75,7 @@ hr {
 
 .sidebar-left ul {
     list-style-type: none;
-    line-height: 1.8;
+    line-height: 3;
 }
 
 .sidebar-left a {
@@ -86,10 +85,6 @@ hr {
 
 .sidebar-left a:hover {
     text-decoration: underline;
-}
-
-.sidebar-left h3 {
-    text-align: center;
 }
 
 .middle-section {
@@ -305,6 +300,22 @@ hr {
     list-style-image: url("Assets/Icons/HelloKittyNod.gif");
     list-style-type: disc;
     line-height: 2.5;
+}
+
+#countLabel {
+    text-align: center;
+    padding: 1vh;
+    margin: 0 auto;
+}
+
+#countButton {
+    width: 50%;
+    margin: 0 auto;
+    background-color: #8f0808;
+    color: #f3d7d7;
+    font-family: "JetBrains Mono", monospace;
+    border: none;
+    padding: 0.5vh;
 }
 
 .blinkies {
