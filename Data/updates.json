@@ -1,5 +1,13 @@
 [
   {
+    "message": "Added counter to index.html",
+    "date": "2026-12-10"
+  },
+  {
+    "message": "chore: update changelog [skip ci]",
+    "date": "2026-12-10"
+  },
+  {
     "message": "Layout revamp, theme revamp, added status, commit display & added dev skills.",
     "date": "2026-12-10"
   },
@@ -9,14 +17,6 @@
   },
   {
     "message": "Merge branch 'main' of https://github.com/Redreeh/MyWebsite",
-    "date": "2026-12-07"
-  },
-  {
-    "message": "Initial commit",
-    "date": "2026-12-07"
-  },
-  {
-    "message": "Initial commit",
     "date": "2026-12-07"
   }
 ]
